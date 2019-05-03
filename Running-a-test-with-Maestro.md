@@ -35,7 +35,11 @@ The Car Client is a program on the RC-Car which communicates with the server so 
 To start the Car Client, execute the MaestroStart.sh script on the desktop. You should see a new window appear. In the top left corner of this window you should see one or more IP-Addresses. Only the addresses visible here are usable when connecting to the server.
 
 
+To exit the Car client, simply swipe left on the touchscreen and press the close button as shown below.
+
+<GIF>
+
+## Start testing!
+
 Everything should be working at this point and you can follow [this](#) guide to start testing.
 
-
-To exit the Car client, simply swipe left on the touchscreen and press the close button.
