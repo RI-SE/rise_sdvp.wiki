@@ -4,10 +4,10 @@ Running a test with the Maestro server is as easy as pie. Just follow the steps 
 To get your object to follow a trajectory, you will need to complete following steps:
 **Note:** You will need a running Maestro server to get this to work. Use [this](#) guide if you don't already have one.
 
-1. ## Start the GUC
+## 1. Start the GUC
 You can follow [this](#) guide to get started with the GUC. Once you have connected, you may proceed to the next step.
 
-2. ## Setup the RC-Car
+## 2. Setup the RC-Car
 
 ### Power on
 
@@ -39,7 +39,7 @@ To exit the Car client, simply swipe left on the touchscreen and press the close
 
 <GIF>
 
-## Start testing!
+## 3. Start testing!
 
 Everything should be working at this point and you can follow [this](#) guide to start testing.
 
