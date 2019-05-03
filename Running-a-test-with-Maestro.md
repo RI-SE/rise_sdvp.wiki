@@ -33,3 +33,9 @@ You may still use the Wifi to connect to a network if you do not require the mod
 The Car Client is a program on the RC-Car which communicates with the server so that you will be able to tell it what to do. 
 
 To start the Car Client, execute the MaestroStart.sh script on the desktop. You should see a new window appear. In the top left corner of this window you should see one or more IP-Addresses. Only the addresses visible here are usable when connecting to the server.
+
+
+Everything should be working at this point and you can follow [this](#) guide to start testing.
+
+
+To exit the Car client, simply swipe left on the touchscreen and press the close button.
