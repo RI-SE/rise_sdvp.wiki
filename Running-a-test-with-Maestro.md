@@ -5,7 +5,7 @@ To get your object to follow a trajectory, you will need to complete following s
 **Note:** You will need a running Maestro server to get this to work. Use [this](#) guide if you don't already have one.
 
 ## 1. Start the GUC
-You can follow [this](#) guide to get started with the GUC. Once you have connected, you may proceed to the next step.
+You can follow [this](https://github.com/RI-SE/Maestro-Tools/wiki/User-Guide:-GUC) guide to get started with the GUC. Once you have connected, you may proceed to the next step.
 
 ## 2. Setup the RC-Car
 
@@ -41,5 +41,5 @@ To exit the Car client, simply swipe left on the touchscreen and press the close
 
 ## 3. Start testing!
 
-Everything should be working at this point and you can follow [this](#) guide to start testing.
+Everything should be working at this point and you can follow [this](https://github.com/RI-SE/Maestro-Tools/wiki/User-Guide:-GUC) guide to start testing.
 
